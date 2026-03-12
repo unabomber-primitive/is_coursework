@@ -1,0 +1,62 @@
+.audit-table {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.details-cell {
+  max-width: 300px;
+  font-size: 12px;
+}
+
+.value-change {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.old-value {
+  color: #f44336;
+}
+
+.new-value {
+  color: #4CAF50;
+}
+
+.action-create {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.action-update {
+  background-color: #2196F3;
+  color: white;
+}
+
+.action-delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.action-status_change {
+  background-color: #FF9800;
+  color: white;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.pagination button {
+  width: auto;
+  padding: 10px 20px;
+}
+
+.pagination span {
+  color: #666;
+}

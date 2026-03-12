@@ -1,0 +1,1 @@
+DROP DATABASE IF EXISTS sca_vuln_mgmt;
